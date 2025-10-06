@@ -1,0 +1,121 @@
+* {
+    padding: 0;
+    margin: 0;
+    --primary-color1: #005a9e;
+    --primary-color2: #71afe5;
+    --primary-color3: #f7ecec;
+    --primary-color4: #111184;
+}
+
+body {
+    margin: 0 auto;
+    text-align: center;
+    padding: 0;
+    background-image: url('https://thumbs.dreamstime.com/b/%C3%ADcone-de-fundo-do-c%C3%ADrculo-obras-constru%C3%A7%C3%A3o-isolado-em-branco-184986917.jpg');
+}
+
+nav {
+    line-height: 6.0;
+    text-align: right;
+    padding: 0px 230px;
+}
+
+ul,
+li {
+    display: inline-block;
+    padding-right: 84px;
+    font-family: sans-serif;
+}
+
+li, a {
+    text-decoration: none;
+    color: var(--primary-color4);
+    font-weight: bold;
+}
+
+img {
+    position: relative;
+    right: 93%;
+    max-width: 180px;
+    width: 150px;
+    top: -94px;
+}
+
+.Hecalogo {
+    right: 110%;
+    top: -143px;
+    width: 34px;
+    max-width: 50px;
+}
+
+input {
+    position: relative;
+    flex-direction: column;
+    display: flex;
+    left: 73%;
+    top: 90%;
+    top: -211px;
+    cursor: pointer;
+    background: linear-gradient(to right, #005a9e, #71afe5);
+    color: var(--primary-color3);
+    border: none;
+    font-weight: bold;
+    width: 152px;
+    max-width: 170px;
+    height: 33px;
+    border-radius: 20px;
+    font-size: 11pt;
+    font-family: sans-serif;
+}
+
+h1 {
+    color: var(--primary-color4);
+    text-align: left;
+    position: relative;
+    left: 7%;
+    margin-top: -100px;
+    font-family: sans-serif;
+}
+
+p {
+    font-weight: bold;
+    color: var(--primary-color4);
+    text-align: left;
+    line-height: 1.2;
+    position: relative;
+    top: 15px;
+    left: 7%;
+    font-family: sans-serif;
+}
+
+button {
+    background: linear-gradient(to right, #005a9e, #71afe5);
+    color: var(--primary-color3);
+    font-weight: bold;
+    font-size: 11pt;
+    cursor: pointer;
+    max-width: 200px;
+    width: 151px;
+    height: 34px;
+    border-radius: 20px;
+    float: left;
+    border: none;
+    margin: 4% 7%;
+}
+
+.About {
+    position: relative;
+    top: 544px;
+    text-align: left;
+    left: 17%;
+}
+
+span {
+    font-weight: bold;
+    font-size: 12pt;
+}
+
+#contato {
+    position: relative;
+    left: 25%;
+}
